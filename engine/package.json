@@ -1,0 +1,17 @@
+{
+  "name": "@codetrace/engine",
+  "version": "0.4.2",
+  "productName": "CodeTrace Studio",
+  "private": true,
+  "main": "api.cjs",
+  "scripts": {
+    "build:go": "node build-go.cjs",
+    "analyze": "node cli.cjs"
+  },
+  "dependencies": {
+    "@repomix/tree-sitter-wasms": "0.1.20",
+    "jsonc-parser": "3.3.1",
+    "typescript": "5.9.3",
+    "web-tree-sitter": "0.25.10"
+  }
+}

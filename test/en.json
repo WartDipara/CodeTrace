@@ -1,0 +1,16 @@
+{
+  "folder": "Folder",
+  "script": "Script",
+  "helpHeading": "Help -",
+  "renameOffline": "Rename offline",
+  "overlap": "Duplicate",
+  "nested": "nested",
+  "virtualRoot": "Virtual root",
+  "savedWorkspace": "Saved workspace",
+  "ambiguous": "Ambiguous",
+  "readOnly": "read-only",
+  "savedReport": "Saved report",
+  "cancelled": "Analysis cancelled",
+  "goUnicode": "package main\nimport \"example.test/tools/api\"\nfunc Run()int{ _=\"\u4e2d\u6587\ud83c\udf3f\";return api.Sum() }",
+  "pythonUnicode": "from .mathlib import sum as add\n\ndef fromPython():\n    text = \"\u4e2d\u6587\ud83c\udf3f\"; return add(1,2)"
+}

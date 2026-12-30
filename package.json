@@ -1,0 +1,45 @@
+{
+  "name": "codetrace-studio",
+  "productName": "CodeTrace Studio",
+  "version": "0.4.2",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "start": "npm run build && electron .",
+    "analyze": "node engine/cli.cjs",
+    "test": "node --test test/*.test.cjs",
+    "test:workbench": "node test/workbench.cjs",
+    "test:desktop": "node test/desktop.cjs",
+    "test:languages": "node test/languages-desktop.cjs",
+    "package": "npm run build && node desktop/package.cjs",
+    "web": "npm run build && node web/server.cjs",
+    "web:serve": "node web/server.cjs",
+    "build:go": "node engine/build-go.cjs",
+    "typecheck": "tsc -p ui/tsconfig.json",
+    "build": "npm run typecheck && vite build",
+    "test:web": "node test/web.cjs",
+    "format": "prettier --write \"{desktop,engine,host,test,ui,web}/**/*.{cjs,mjs,js,ts,tsx,css,html,json}\" package.json vite.config.mjs .prettierrc.json",
+    "format:check": "prettier --check \"{desktop,engine,host,test,ui,web}/**/*.{cjs,mjs,js,ts,tsx,css,html,json}\" package.json vite.config.mjs .prettierrc.json",
+    "test:all": "npm run format:check && npm run build:go && npm run build && npm test && npm run test:web && npm run test:languages && npm run test:workbench && npm run test:desktop -- --if-available"
+  },
+  "dependencies": {
+    "lucide": "0.468.0",
+    "prismjs": "1.30.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@electron/packager": "20.3.1",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "electron": "40.10.6",
+    "playwright-core": "1.58.2",
+    "prettier": "3.10.3",
+    "resedit": "2.0.3",
+    "typescript": "5.9.3",
+    "vite": "7.3.8"
+  },
+  "workspaces": [
+    "engine"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "contains": "Contains",
+  "import": "Imports",
+  "extends": "Extends",
+  "script": "Attaches script",
+  "bind": "Binds",
+  "call": "Calls",
+  "access": "Accesses",
+  "typeRef": "Uses type",
+  "route": "Routes to",
+  "load": "Loads",
+  "emit": "Emits",
+  "listen": "Listener",
+  "register": "Registers",
+  "off": "Unsubscribes",
+  "trigger": "Click",
+  "instantiate": "Instantiates",
+  "instance": "Prefab instance",
+  "callback": "Callback",
+  "ref": "Reference",
+  "definition": "Definition",
+  "related": "Target declaration"
+}

@@ -1,0 +1,7 @@
+{
+  "schema": 1,
+  "directories": [
+    "../G7-client",
+    "../G7-server"
+  ]
+}

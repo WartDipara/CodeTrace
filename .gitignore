@@ -1,0 +1,12 @@
+node_modules/
+dist/
+test-output/
+*.log
+engine/goscan.exe
+engine/goscan
+build/
+.env
+.env.*
+*.relations.json
+*.ctstudio
+!/G7.ctstudio
